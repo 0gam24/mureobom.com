@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-06-11T08:12:07.863239Z",
+  "generated_at": "2026-12-12T10:58:04.760901Z",
   "count": 20,
   "items": [
     {
@@ -7,61 +7,80 @@
       "path": "/tax",
       "keyword": "4대보험 세금",
       "slug": "4대보험-세금",
-      "score": 46.46,
+      "derived": false,
+      "score": 65.69,
       "signals": {
-        "trend_momentum": 0.052,
+        "trend_momentum": 0.482,
         "question_volume": 0.48,
-        "cluster_fit": 1.0,
+        "cluster_fit": 1.1,
         "freshness": 1.0
       }
     },
     {
       "cluster": "tax",
       "path": "/tax",
-      "keyword": "종합소득세 환급",
-      "slug": "종합소득세-환급",
-      "score": 46.45,
-      "signals": {
-        "trend_momentum": 0.051,
-        "question_volume": 0.48,
-        "cluster_fit": 1.0,
-        "freshness": 1.0
-      }
-    },
-    {
-      "cluster": "tax",
-      "path": "/tax",
-      "keyword": "부가가치세 신고",
-      "slug": "부가가치세-신고",
-      "score": 44.4,
+      "keyword": "종합소득세 신고 세금",
+      "slug": "종합소득세-신고-세금",
+      "derived": true,
+      "score": 47.9,
       "signals": {
         "trend_momentum": 0.0,
-        "question_volume": 0.48,
-        "cluster_fit": 1.0,
+        "question_volume": 0.53,
+        "cluster_fit": 1.1,
         "freshness": 1.0
       }
     },
     {
       "cluster": "tax",
       "path": "/tax",
-      "keyword": "사업소득 경비처리",
-      "slug": "사업소득-경비처리",
-      "score": 44.4,
+      "keyword": "종합소득세 신고 연말정산",
+      "slug": "종합소득세-신고-연말정산",
+      "derived": true,
+      "score": 47.0,
       "signals": {
         "trend_momentum": 0.0,
-        "question_volume": 0.48,
-        "cluster_fit": 1.0,
+        "question_volume": 0.5,
+        "cluster_fit": 1.1,
         "freshness": 1.0
       }
     },
     {
       "cluster": "tax",
       "path": "/tax",
-      "keyword": "프리랜서 종합소득세",
-      "slug": "프리랜서-종합소득세",
-      "score": 44.4,
+      "keyword": "종합소득세 신고 문의합니다",
+      "slug": "종합소득세-신고-문의합니다",
+      "derived": true,
+      "score": 47.0,
       "signals": {
         "trend_momentum": 0.0,
+        "question_volume": 0.5,
+        "cluster_fit": 1.1,
+        "freshness": 1.0
+      }
+    },
+    {
+      "cluster": "tax",
+      "path": "/tax",
+      "keyword": "종합소득세 환급 세금",
+      "slug": "종합소득세-환급-세금",
+      "derived": true,
+      "score": 47.0,
+      "signals": {
+        "trend_momentum": 0.0,
+        "question_volume": 0.5,
+        "cluster_fit": 1.1,
+        "freshness": 1.0
+      }
+    },
+    {
+      "cluster": "support",
+      "path": "/support",
+      "keyword": "햇살론",
+      "slug": "햇살론",
+      "derived": false,
+      "score": 45.98,
+      "signals": {
+        "trend_momentum": 0.039,
         "question_volume": 0.48,
         "cluster_fit": 1.0,
         "freshness": 1.0
@@ -70,12 +89,13 @@
     {
       "cluster": "support",
       "path": "/support",
-      "keyword": "실업급여 신청방법",
-      "slug": "실업급여-신청방법",
-      "score": 53.46,
+      "keyword": "근로장려금 알고",
+      "slug": "근로장려금-알고",
+      "derived": true,
+      "score": 45.3,
       "signals": {
-        "trend_momentum": 0.227,
-        "question_volume": 0.48,
+        "trend_momentum": 0.0,
+        "question_volume": 0.51,
         "cluster_fit": 1.0,
         "freshness": 1.0
       }
@@ -83,12 +103,13 @@
     {
       "cluster": "support",
       "path": "/support",
-      "keyword": "국민취업지원제도",
-      "slug": "국민취업지원제도",
-      "score": 50.9,
+      "keyword": "출산지원금 출산",
+      "slug": "출산지원금-출산",
+      "derived": true,
+      "score": 45.0,
       "signals": {
-        "trend_momentum": 0.17,
-        "question_volume": 0.47,
+        "trend_momentum": 0.0,
+        "question_volume": 0.5,
         "cluster_fit": 1.0,
         "freshness": 1.0
       }
@@ -96,12 +117,13 @@
     {
       "cluster": "support",
       "path": "/support",
-      "keyword": "실업급여 조건",
-      "slug": "실업급여-조건",
-      "score": 46.19,
+      "keyword": "출산지원금 지원금",
+      "slug": "출산지원금-지원금",
+      "derived": true,
+      "score": 45.0,
       "signals": {
-        "trend_momentum": 0.045,
-        "question_volume": 0.48,
+        "trend_momentum": 0.0,
+        "question_volume": 0.5,
         "cluster_fit": 1.0,
         "freshness": 1.0
       }
@@ -109,8 +131,9 @@
     {
       "cluster": "support",
       "path": "/support",
-      "keyword": "근로장려금",
-      "slug": "근로장려금",
+      "keyword": "실업급여 조건 이직",
+      "slug": "실업급여-조건-이직",
+      "derived": true,
       "score": 44.7,
       "signals": {
         "trend_momentum": 0.0,
@@ -120,79 +143,85 @@
       }
     },
     {
-      "cluster": "support",
-      "path": "/support",
-      "keyword": "자녀장려금",
-      "slug": "자녀장려금",
-      "score": 44.7,
+      "cluster": "loan",
+      "path": "/loan",
+      "keyword": "중도상환수수료 생애최초",
+      "slug": "중도상환수수료-생애최초",
+      "derived": true,
+      "score": 48.6,
       "signals": {
         "trend_momentum": 0.0,
+        "question_volume": 0.52,
+        "cluster_fit": 1.15,
+        "freshness": 1.0
+      }
+    },
+    {
+      "cluster": "loan",
+      "path": "/loan",
+      "keyword": "중도상환수수료 신혼부부",
+      "slug": "중도상환수수료-신혼부부",
+      "derived": true,
+      "score": 48.0,
+      "signals": {
+        "trend_momentum": 0.0,
+        "question_volume": 0.5,
+        "cluster_fit": 1.15,
+        "freshness": 1.0
+      }
+    },
+    {
+      "cluster": "loan",
+      "path": "/loan",
+      "keyword": "전세자금대출 조건 전세",
+      "slug": "전세자금대출-조건-전세",
+      "derived": true,
+      "score": 47.4,
+      "signals": {
+        "trend_momentum": 0.0,
+        "question_volume": 0.48,
+        "cluster_fit": 1.15,
+        "freshness": 1.0
+      }
+    },
+    {
+      "cluster": "loan",
+      "path": "/loan",
+      "keyword": "전세자금대출 조건 대출",
+      "slug": "전세자금대출-조건-대출",
+      "derived": true,
+      "score": 47.4,
+      "signals": {
+        "trend_momentum": 0.0,
+        "question_volume": 0.48,
+        "cluster_fit": 1.15,
+        "freshness": 1.0
+      }
+    },
+    {
+      "cluster": "loan",
+      "path": "/loan",
+      "keyword": "전세자금대출 조건 개인회생",
+      "slug": "전세자금대출-조건-개인회생",
+      "derived": true,
+      "score": 47.4,
+      "signals": {
+        "trend_momentum": 0.0,
+        "question_volume": 0.48,
+        "cluster_fit": 1.15,
+        "freshness": 1.0
+      }
+    },
+    {
+      "cluster": "insurance",
+      "path": "/insurance",
+      "keyword": "연금저축 세액공제",
+      "slug": "연금저축-세액공제",
+      "derived": false,
+      "score": 66.2,
+      "signals": {
+        "trend_momentum": 0.537,
         "question_volume": 0.49,
-        "cluster_fit": 1.0,
-        "freshness": 1.0
-      }
-    },
-    {
-      "cluster": "loan",
-      "path": "/loan",
-      "keyword": "마이너스통장",
-      "slug": "마이너스통장",
-      "score": 49.78,
-      "signals": {
-        "trend_momentum": 0.134,
-        "question_volume": 0.48,
-        "cluster_fit": 1.0,
-        "freshness": 1.0
-      }
-    },
-    {
-      "cluster": "loan",
-      "path": "/loan",
-      "keyword": "신용대출 금리",
-      "slug": "신용대출-금리",
-      "score": 47.12,
-      "signals": {
-        "trend_momentum": 0.068,
-        "question_volume": 0.48,
-        "cluster_fit": 1.0,
-        "freshness": 1.0
-      }
-    },
-    {
-      "cluster": "loan",
-      "path": "/loan",
-      "keyword": "대출 갈아타기",
-      "slug": "대출-갈아타기",
-      "score": 46.98,
-      "signals": {
-        "trend_momentum": 0.065,
-        "question_volume": 0.48,
-        "cluster_fit": 1.0,
-        "freshness": 1.0
-      }
-    },
-    {
-      "cluster": "loan",
-      "path": "/loan",
-      "keyword": "보금자리론",
-      "slug": "보금자리론",
-      "score": 45.67,
-      "signals": {
-        "trend_momentum": 0.032,
-        "question_volume": 0.48,
-        "cluster_fit": 1.0,
-        "freshness": 1.0
-      }
-    },
-    {
-      "cluster": "loan",
-      "path": "/loan",
-      "keyword": "전세자금대출 조건",
-      "slug": "전세자금대출-조건",
-      "score": 45.09,
-      "signals": {
-        "trend_momentum": 0.017,
-        "question_volume": 0.48,
         "cluster_fit": 1.0,
         "freshness": 1.0
       }
@@ -200,11 +229,26 @@
     {
       "cluster": "insurance",
       "path": "/insurance",
-      "keyword": "실손보험 청구",
-      "slug": "실손보험-청구",
-      "score": 47.99,
+      "keyword": "국민연금 수령액",
+      "slug": "국민연금-수령액",
+      "derived": false,
+      "score": 59.1,
       "signals": {
-        "trend_momentum": 0.097,
+        "trend_momentum": 0.36,
+        "question_volume": 0.49,
+        "cluster_fit": 1.0,
+        "freshness": 1.0
+      }
+    },
+    {
+      "cluster": "insurance",
+      "path": "/insurance",
+      "keyword": "퇴직연금 IRP",
+      "slug": "퇴직연금-IRP",
+      "derived": false,
+      "score": 52.54,
+      "signals": {
+        "trend_momentum": 0.211,
         "question_volume": 0.47,
         "cluster_fit": 1.0,
         "freshness": 1.0
@@ -215,9 +259,10 @@
       "path": "/insurance",
       "keyword": "자동차보험 할증",
       "slug": "자동차보험-할증",
-      "score": 47.5,
+      "derived": false,
+      "score": 45.28,
       "signals": {
-        "trend_momentum": 0.077,
+        "trend_momentum": 0.022,
         "question_volume": 0.48,
         "cluster_fit": 1.0,
         "freshness": 1.0
@@ -226,38 +271,13 @@
     {
       "cluster": "insurance",
       "path": "/insurance",
-      "keyword": "4대보험 가입",
-      "slug": "4대보험-가입",
-      "score": 45.05,
-      "signals": {
-        "trend_momentum": 0.024,
-        "question_volume": 0.47,
-        "cluster_fit": 1.0,
-        "freshness": 1.0
-      }
-    },
-    {
-      "cluster": "insurance",
-      "path": "/insurance",
-      "keyword": "국민연금 수령액",
-      "slug": "국민연금-수령액",
-      "score": 44.4,
+      "keyword": "연금저축 세액공제 공제",
+      "slug": "연금저축-세액공제-공제",
+      "derived": true,
+      "score": 44.7,
       "signals": {
         "trend_momentum": 0.0,
-        "question_volume": 0.48,
-        "cluster_fit": 1.0,
-        "freshness": 1.0
-      }
-    },
-    {
-      "cluster": "insurance",
-      "path": "/insurance",
-      "keyword": "건강보험 피부양자",
-      "slug": "건강보험-피부양자",
-      "score": 44.4,
-      "signals": {
-        "trend_momentum": 0.0,
-        "question_volume": 0.48,
+        "question_volume": 0.49,
         "cluster_fit": 1.0,
         "freshness": 1.0
       }
